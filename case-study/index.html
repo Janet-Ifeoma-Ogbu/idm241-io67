@@ -160,13 +160,13 @@
     }
 
     .hero-meta span {
-        font-size: 10px;
+        font-size: 13px;
         color: var(--gray);
         letter-spacing: 1px;
     }
 
     .hero-meta p {
-        font-size: 13px;
+        font-size: 15px;
         margin-top: 5px;
     }
 
@@ -273,9 +273,9 @@
     ============================== */
 
     .context-grid {
-        display: grid;
-        grid-template-columns: 1.3fr 0.7fr;
-        gap: 80px;
+        display: flex;
+        width: 100%;
+        gap: 50px;
     }
 
     .context-main h3 {
@@ -293,30 +293,14 @@
     .goals-card {
         background: var(--card);
         border-radius: 12px;
-        padding: 35px;
+        padding: 8px;
+    
     }
 
-    .goals-card h3 {
-        font-size: 20px;
-        margin-bottom: 25px;
+    .goals-card img {
+        width: 300px;
     }
 
-    .goals-card ul {
-        list-style: none;
-    }
-
-    .goals-card li {
-        color: var(--gray);
-        font-size: 13px;
-        padding: 12px 0;
-        border-bottom: 1px solid var(--border);
-    }
-
-    .goals-card li::before {
-        content: "↗";
-        color: var(--green);
-        margin-right: 12px;
-    }
 
     .project-details {
         margin-top: 35px;
@@ -418,6 +402,479 @@
     }
 
 
+   
+
+    .process-foundation {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+        margin-bottom: 85px;
+    }
+
+    .foundation-card {
+        background: var(--dark);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 25px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .foundation-label {
+        color: var(--green);
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 1.5px;
+    }
+
+    .foundation-card h3 {
+        font-size: 21px;
+        line-height: 1.3;
+        margin: 18px 0 12px;
+    }
+
+    .foundation-card p {
+        font-size: 13px;
+        color: var(--gray);
+        margin-bottom: 25px;
+    }
+
+    .foundation-image {
+        margin-top: auto;
+        background: var(--card);
+        border-radius: 7px;
+        overflow: hidden;
+    }
+
+    .foundation-image img {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+    }
+
+
+    /* ==============================
+    PROCESS SUBHEADING
+    ============================== */
+
+    .process-subheading {
+        margin-bottom: 30px;
+    }
+
+    .process-subheading span {
+        color: var(--green);
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 2px;
+    }
+
+    .process-subheading h3 {
+        font-size: 30px;
+        letter-spacing: -1px;
+        margin-top: 10px;
+    }
+
+
+/* ==============================
+   RESEARCH SECTIONS
+============================== */
+
+    .research-section {
+        margin-bottom: 85px;
+    }
+
+    .research-section h3 {
+        font-size: 28px;
+        margin: 15px 0;
+        letter-spacing: -1px;
+    }
+
+    .research-intro {
+        max-width: 650px;
+        color: var(--gray);
+        font-size: 14px;
+        margin-bottom: 30px;
+    }
+
+    .foundation-label {
+        color: var(--green);
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 2px;
+    }
+
+
+    /* ==============================
+    TARGET AUDIENCE
+    ============================== */
+
+    .audience-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+    }
+
+    .audience-card {
+        background: var(--dark);
+        border: 1px solid var(--border);
+        padding: 25px;
+        border-radius: 10px;
+    }
+
+    .card-number {
+        color: var(--green);
+        font-size: 12px;
+        font-weight: 700;
+    }
+
+    .audience-card h4 {
+        font-size: 18px;
+        margin: 15px 0;
+    }
+
+    .audience-card ul,
+    .persona-content ul {
+        list-style: none;
+    }
+
+    .audience-card li,
+    .persona-content li {
+        color: var(--gray);
+        font-size: 12px;
+        padding: 9px 0;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .audience-card li::before,
+    .persona-content li::before {
+        content: "•";
+        color: var(--green);
+        margin-right: 10px;
+    }
+
+
+    /* ==============================
+    USER PERSONA
+    ============================== */
+
+    .persona-card {
+        margin-top: 22px;
+        padding: 30px;
+        background: var(--card);
+        border-radius: 10px;
+    }
+
+    .persona-heading span {
+        color: var(--green);
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .persona-heading h4 {
+        font-size: 21px;
+        margin-top: 8px;
+    }
+
+    .persona-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 45px;
+        margin-top: 25px;
+    }
+
+    .persona-content h5 {
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+
+    /* ==============================
+    USER JOURNEY MAP
+    ============================== */
+
+    .journey-wrapper {
+        overflow-x: auto;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+    }
+
+    .journey-table {
+        width: 100%;
+        min-width: 750px;
+        border-collapse: collapse;
+        text-align: left;
+    }
+
+    .journey-table th,
+    .journey-table td {
+        padding: 20px 16px;
+        border-bottom: 1px solid var(--border);
+        vertical-align: top;
+        font-size: 12px;
+    }
+
+    .journey-table thead th {
+        background: var(--card);
+        color: var(--green);
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .journey-table tbody th {
+        background: var(--dark);
+        color: var(--white);
+        font-size: 10px;
+        letter-spacing: 1px;
+        min-width: 130px;
+    }
+
+    .journey-table td {
+        color: var(--gray);
+        background: var(--dark);
+        line-height: 1.7;
+    }
+
+    .journey-table tr:last-child th,
+    .journey-table tr:last-child td {
+        border-bottom: none;
+    }
+
+    .journey-note {
+        margin-top: 20px;
+        padding: 22px;
+        background: var(--card);
+        border-left: 3px solid var(--green);
+        border-radius: 5px;
+    }
+
+    .journey-note span {
+        color: var(--green);
+        font-size: 10px;
+        letter-spacing: 1px;
+        font-weight: 700;
+    }
+
+    .journey-note p {
+        color: var(--gray);
+        font-size: 13px;
+        margin-top: 8px;
+    }
+
+
+    /* ==============================
+    STYLE GUIDE
+    ============================== */
+
+    .guide-subheading {
+        font-size: 17px;
+        margin: 35px 0 18px;
+    }
+
+
+    /* Color palette */
+
+    .color-grid {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 15px;
+    }
+
+    .color-card {
+        background: var(--dark);
+        border: 1px solid var(--border);
+        padding: 10px;
+        border-radius: 8px;
+    }
+
+    .color-swatch {
+        width: 100%;
+        height: 90px;
+        border-radius: 5px;
+        border: 1px solid rgba(255,255,255,0.12);
+    }
+
+    .color-card h5 {
+        font-size: 12px;
+        margin-top: 12px;
+    }
+
+    .color-card p {
+        font-size: 11px;
+        color: var(--gray);
+        margin-top: 4px;
+        font-family: monospace;
+    }
+
+
+    /* Typography */
+
+    .type-card {
+        background: var(--dark);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 30px;
+        display: flex;
+        justify-content: space-between;
+        gap: 25px;
+        align-items: center;
+    }
+
+    .type-card span {
+        color: var(--green);
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .type-card h2 {
+        font-size: 48px;
+        letter-spacing: -2px;
+        margin: 10px 0;
+    }
+
+    .type-card p {
+        color: var(--gray);
+        font-size: 12px;
+    }
+
+    .type-weights {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+
+    /* Interface elements */
+
+    .interface-elements {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+    }
+
+    .element-preview {
+        background: var(--dark);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 22px;
+        min-height: 120px;
+    }
+
+    .element-preview > span {
+        color: var(--gray);
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .sample-button {
+        display: block;
+        background: var(--green);
+        border: none;
+        border-radius: 30px;
+        padding: 9px 25px;
+        color: var(--black);
+        font-weight: 700;
+        margin-top: 18px;
+    }
+
+    .sample-icons {
+        display: flex;
+        gap: 25px;
+        margin-top: 10px;
+        font-size: 25px;
+    }
+
+    .sample-icons span {
+        color: var(--white);
+    }
+
+    .sample-state {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-top: 18px;
+        font-size: 12px;
+    }
+
+    .sample-state span {
+        width: 10px;
+        height: 10px;
+        background: var(--green);
+        border-radius: 50%;
+    }
+
+
+    /* ==============================
+    RESPONSIVE
+    ============================== */
+
+    @media (max-width: 850px) {
+
+        .audience-grid {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .color-grid {
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+    }
+
+    @media (max-width: 600px) {
+
+        .audience-grid,
+        .persona-content,
+        .interface-elements {
+            grid-template-columns: 1fr;
+        }
+
+        .color-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .type-card {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .type-card h2 {
+            font-size: 38px;
+        }
+
+        .research-section h3 {
+            font-size: 24px;
+        }
+
+    }
+
+
+
+    @media (max-width: 850px) {
+
+        .process-foundation {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+    }
+
+    @media (max-width: 600px) {
+
+        .process-foundation {
+            grid-template-columns: 1fr;
+            gap: 18px;
+            margin-bottom: 60px;
+        }
+
+        .foundation-card {
+            padding: 22px;
+        }
+
+        .process-subheading h3 {
+            font-size: 25px;
+        }
+
+    }
+
+
     /* ==============================
     SOLUTION
     ============================== */
@@ -441,12 +898,17 @@
     .solution-image {
         overflow: hidden;
         border-radius: 10px;
-        background: var(--card);
     }
 
-    .solution-image img {
+    /* .solution-image img {
         aspect-ratio: 16 / 10;
         transition: transform 0.4s;
+    } */
+
+    .solution-image video {
+        aspect-ratio: 16 / 10;
+        transition: transform 0.4s;
+        width: 550px;
     }
 
     .solution-image:hover img {
@@ -648,11 +1110,14 @@
             padding-right: 6%;
         }
 
-        .context-grid,
+        
+        
         .results-grid {
             grid-template-columns: 1fr;
             gap: 35px;
         }
+        
+
 
         .solution-feature,
         .solution-feature.reverse {
@@ -768,7 +1233,7 @@
             <a href="#results">Results</a>
         </nav>
 
-        <a href="#solution" class="nav-button">View Project ↗</a>
+        <a href="https://idm241-io67-sflq.vercel.app/final/build/index.html" class="nav-button">View Project ↗</a>
 
     </header>
 
@@ -802,11 +1267,11 @@
 
                 <!-- Replace with your final project screenshot -->
 
-                <img src="../images/spotify.jpg"
+                <img src="../images/homepg.png"
                      alt="Spotify microinteraction prototype">
 
                 <div class="image-label">
-                    FINAL PROTOTYPE / 01
+                    SPOTIFY
                 </div>
 
             </div>
@@ -870,29 +1335,7 @@
             </div>
 
 
-            <div class="stats-grid">
-
-                <div class="stat">
-                    <h3>01</h3>
-                    <p>4 months-long project</p>
-                </div>
-
-                <div class="stat">
-                    <h3>02</h3>
-                    <p>Interactive prototypes</p>
-                </div>
-
-                <div class="stat">
-                    <h3>03</h3>
-                    <p>Core technologies</p>
-                </div>
-
-                <div class="stat">
-                    <h3>04</h3>
-                    <p>Working final prototype</p>
-                </div>
-
-            </div>
+            
 
         </section>
 
@@ -943,27 +1386,16 @@
 
                 <div class="goals-card">
 
-                    <h3>Project Objectives</h3>
+                    <img src="../images/screen.jpg" alt="">
 
-                    <ul>
-                        <li>Improve visual feedback.</li>
-                        <li>Make interactions intuitive.</li>
-                        <li>Maintain Spotify's visual identity.</li>
-                        <li>Explore responsive interaction design.</li>
-                        <li>Build a functional web prototype.</li>
-                    </ul>
-
-                    <div class="project-details">
-                        <p><span>TYPE</span> Academic / Solo Project</p>
-                        <p><span>DURATION</span> One Semester</p>
-                        <p><span>TOOLS</span> HTML, CSS, JavaScript</p>
-                    </div>
-
-                </div>
+                </div> 
 
             </div>
 
         </section>
+
+
+       
 
 
         <!-- PROCESS AND INSIGHT -->
@@ -973,9 +1405,291 @@
             <div class="section-heading">
                 <span>03 / PROCESS & INSIGHT</span>
                 <h2>From observation to interaction.</h2>
-                <p>
-                    A look at the steps behind the final prototype.
+        
+            </div>
+
+
+            <!-- RESEARCH AND DESIGN FOUNDATION -->
+
+            <div class="research-section">
+
+        <span class="foundation-label">01 / RESEARCH</span>
+
+        <h3>Target Audience / User Personas</h3>
+
+        <p class="research-intro">
+            The project focuses on Spotify users who regularly
+            listen to music, manage playlists, and explore
+            new songs through the web player.
+        </p>
+
+        <div class="audience-grid">
+
+            <div class="audience-card">
+                <span class="card-number">01</span>
+                <h4>Everyday Listeners</h4>
+                <ul>
+                    <li>Listen to music daily.</li>
+                    <li>Use basic playback controls.</li>
+                    <li>Like and save favorite songs.</li>
+                    <li>Prefer simple, familiar interactions.</li>
+                </ul>
+            </div>
+
+            <div class="audience-card">
+                <span class="card-number">02</span>
+                <h4>Playlist Curators</h4>
+                <ul>
+                    <li>Create and organize playlists.</li>
+                    <li>Add songs to their music library.</li>
+                    <li>Manage their listening queue.</li>
+                    <li>Enjoy having control over their music.</li>
+                </ul>
+            </div>
+
+            <div class="audience-card">
+                <span class="card-number">03</span>
+                <h4>Music Explorers</h4>
+                <ul>
+                    <li>Enjoy discovering new music.</li>
+                    <li>Explore personalized recommendations.</li>
+                    <li>Use shuffle and discovery features.</li>
+                    <li>Enjoy finding songs they haven't heard before.</li>
+                </ul>
+            </div>
+
+        </div>
+
+
+        <div class="persona-card">
+
+            <div class="persona-heading">
+                <span>USER PERSONA</span>
+                <h4>Primary User Profile</h4>
+            </div>
+
+            <div class="persona-content">
+
+                <div>
+                    <h5>Needs & Goals</h5>
+                    <ul>
+                        <li>Quickly interact with music controls.</li>
+                        <li>Receive clear feedback after actions.</li>
+                        <li>Save and organize favorite songs.</li>
+                        <li>Discover new music easily.</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5>Pain Points</h5>
+                    <ul>
+                        <li>Unclear feedback after clicking controls.</li>
+                        <li>Difficulty keeping track of queued songs.</li>
+                        <li>Extra steps when organizing music.</li>
+                        <li>Wanting more control over recommendations.</li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+            <!-- USER JOURNEY MAP -->
+
+            <div class="research-section">
+
+                <span class="foundation-label">02 / USER EXPERIENCE</span>
+
+                <h3>User Journey Map</h3>
+
+                <p class="research-intro">
+                    Mapping how a Spotify user interacts with the
+                    web player, from discovering a song to saving
+                    and organizing music.
                 </p>
+
+                <div class="journey-wrapper">
+
+                    <table class="journey-table">
+
+                        <thead>
+                            <tr>
+                                <th>JOURNEY STAGE</th>
+                                <th>DISCOVER</th>
+                                <th>INTERACT</th>
+                                <th>ORGANIZE</th>
+                                <th>CONTINUE LISTENING</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <th>USER ACTION</th>
+                                <td>Explores music and recommendations.</td>
+                                <td>Previews Smart Shuffle suggestions.</td>
+                                <td>Likes songs or adds them to playlists.</td>
+                                <td>Adds songs to the listening queue.</td>
+                            </tr>
+
+                            <tr>
+                                <th>USER GOAL</th>
+                                <td>Find new music.</td>
+                                <td>Discover songs they might enjoy.</td>
+                                <td>Save and organize favorites.</td>
+                                <td>Plan what plays next.</td>
+                            </tr>
+
+                            <tr>
+                                <th>THOUGHTS</th>
+                                <td>"What should I listen to?"</td>
+                                <td>"I wonder what else I might like."</td>
+                                <td>"I want to save this song."</td>
+                                <td>"What do I want to hear next?"</td>
+                            </tr>
+
+                            <tr>
+                                <th>OPPORTUNITY</th>
+                                <td>Make music discovery engaging.</td>
+                                <td>Provide clear song previews.</td>
+                                <td>Make saving music intuitive.</td>
+                                <td>Show clear queue feedback.</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <div class="journey-note">
+                    <span>DESIGN OPPORTUNITY</span>
+                    <p>
+                        Each stage presents an opportunity to use
+                        microinteractions to make the experience
+                        clearer, more responsive, and easier to use.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- STYLE GUIDE -->
+
+            <div class="research-section">
+
+                <span class="foundation-label">03 / VISUAL DESIGN</span>
+
+                <h3>Style Guide</h3>
+
+                <p class="research-intro">
+                    The visual direction was inspired by Spotify's
+                    recognizable interface, using its signature
+                    green, dark backgrounds, and clean typography.
+                </p>
+
+
+                <h4 class="guide-subheading">Color Palette</h4>
+
+                <div class="color-grid">
+
+                    <div class="color-card">
+                        <div class="color-swatch" style="background: #121212;"></div>
+                        <h5>Spotify Black</h5>
+                        <p>#121212</p>
+                    </div>
+
+                    <div class="color-card">
+                        <div class="color-swatch" style="background: #1DB954;"></div>
+                        <h5>Spotify Green</h5>
+                        <p>#1DB954</p>
+                    </div>
+
+                    <div class="color-card">
+                        <div class="color-swatch" style="background: #FFFFFF;"></div>
+                        <h5>White</h5>
+                        <p>#FFFFFF</p>
+                    </div>
+
+                    <div class="color-card">
+                        <div class="color-swatch" style="background: #242424;"></div>
+                        <h5>Dark Gray</h5>
+                        <p>#242424</p>
+                    </div>
+
+                    <div class="color-card">
+                        <div class="color-swatch" style="background: #B3B3B3;"></div>
+                        <h5>Light Gray</h5>
+                        <p>#B3B3B3</p>
+                    </div>
+
+                </div>
+
+
+                <h4 class="guide-subheading">Typography</h4>
+
+                <div class="type-card">
+
+                    <div>
+                        <span>PRIMARY TYPEFACE</span>
+                        <h2>DM Sans</h2>
+                        <p>ABCDEFGHIJKLMNOPQRSTUVWXYZ</p>
+                        <p>abcdefghijklmnopqrstuvwxyz 0123456789</p>
+                    </div>
+
+                    <div class="type-weights">
+                        <p>Regular / 400</p>
+                        <p>Medium / 500</p>
+                        <p>Bold / 700</p>
+                        <p>Extra Bold / 800</p>
+                    </div>
+
+                </div>
+
+
+                <h4 class="guide-subheading">Interface Elements</h4>
+
+                <div class="interface-elements">
+
+                    <div class="element-preview">
+                        <span>BUTTON</span>
+                        <button class="sample-button">Play</button>
+                    </div>
+
+                    <div class="element-preview">
+                        <span>ICON</span>
+                        <div class="sample-icons">
+                            <span>♡</span>
+                            <span>+</span>
+                            <span>⟳</span>
+                        </div>
+                    </div>
+
+                    <div class="element-preview">
+                        <span>INTERACTIVE STATE</span>
+                        <div class="sample-state">
+                            <span></span>
+                            Active
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- DEVELOPMENT PROCESS -->
+
+            <div class="process-subheading">
+
+                <span>DESIGN & DEVELOPMENT</span>
+
+        
+
             </div>
 
 
@@ -986,7 +1700,7 @@
                     <div class="process-number">01</div>
 
                     <div class="process-image">
-                        <img src="images/research.png"
+                        <img src="../images/homepg2.png"
                              alt="Spotify interface research">
                     </div>
 
@@ -1006,7 +1720,7 @@
                     <div class="process-number">02</div>
 
                     <div class="process-image">
-                        <img src="images/design.png"
+                        <img src="../images/planning.jpg"
                              alt="Interface design exploration">
                     </div>
 
@@ -1026,7 +1740,7 @@
                     <div class="process-number">03</div>
 
                     <div class="process-image">
-                        <img src="images/development.png"
+                        <img src="../images/code.png"
                              alt="Front end development">
                     </div>
 
@@ -1046,7 +1760,7 @@
                     <div class="process-number">04</div>
 
                     <div class="process-image">
-                        <img src="images/prototype.png"
+                        <img src="../images/triggers.png"
                              alt="Final interactive prototype">
                     </div>
 
@@ -1084,45 +1798,56 @@
         </section>
 
 
+        
         <!-- THE SOLUTION -->
 
         <section class="section solution" id="solution">
 
             <div class="section-heading">
+
                 <span>04 / THE SOLUTION</span>
-                <h2>Designed to respond.</h2>
+
+             
+
                 <p>
-                    A collection of interactive experiences
-                    built around the Spotify Web Player.
+                    Three interactive experiences designed to
+                    make everyday Spotify interactions more
+                    intuitive and engaging.
                 </p>
+
             </div>
 
+
+            <!-- SMART SHUFFLE PREVIEW -->
 
             <div class="solution-feature">
 
                 <div class="solution-image">
-                    <img src="images/save-playlist.png"
-                         alt="Spotify save playlist interaction">
+
+                    <video src="../videos/shuffle.mp4"  controls></video>
+
+                    
+
                 </div>
 
                 <div class="solution-text">
 
                     <span>INTERACTION 01</span>
 
-                    <h3>Save Playlist</h3>
+                    <h3>Smart Shuffle Preview</h3>
 
                     <p>
-                        A save interaction designed to give
-                        users immediate visual feedback when
-                        adding a playlist to their library.
-                        An undo option allows users to reverse
-                        the action within five seconds.
+                        An interactive Smart Shuffle experience
+                        that introduces three suggested songs
+                        to users. The preview allows users to
+                        explore recommended tracks and discover
+                        new music while listening to their playlist.
                     </p>
 
                     <div class="tags">
-                        <span>Visual Feedback</span>
-                        <span>Undo Action</span>
-                        <span>JavaScript</span>
+                        <span>Music Discovery</span>
+                        <span>Song Recommendations</span>
+                        <span>Interactive Preview</span>
                     </div>
 
                 </div>
@@ -1130,31 +1855,35 @@
             </div>
 
 
+            <!-- ADD TO QUEUE WITH COUNTER -->
+
             <div class="solution-feature reverse">
 
                 <div class="solution-image">
-                    <img src="images/queue.png"
-                         alt="Spotify queue interaction">
+
+                    <video src="../videos/queue.mp4" controls></video>
+
+
                 </div>
 
                 <div class="solution-text">
 
                     <span>INTERACTION 02</span>
 
-                    <h3>Queue</h3>
+                    <h3>Add to Queue with Counter</h3>
 
                     <p>
-                        A queue interaction that demonstrates
-                        how users can manage upcoming songs
-                        and understand what will play next.
-                        The prototype explores clearer feedback
-                        when interacting with the queue.
+                        An interactive queue feature that allows
+                        users to add songs to their upcoming
+                        listening queue. A counter provides
+                        immediate visual feedback, helping users
+                        keep track of the songs they have added.
                     </p>
 
                     <div class="tags">
-                        <span>Music Controls</span>
-                        <span>Interaction Feedback</span>
-                        <span>JavaScript</span>
+                        <span>Queue Management</span>
+                        <span>Visual Feedback</span>
+                        <span>Song Controls</span>
                     </div>
 
                 </div>
@@ -1162,30 +1891,35 @@
             </div>
 
 
+            <!-- LIKE SONG + ADD TO PLAYLIST -->
+
             <div class="solution-feature">
 
                 <div class="solution-image">
-                    <img src="images/smart-shuffle.png"
-                         alt="Spotify smart shuffle preview">
+
+                <video src="../videos/like.mp4"  controls></video>
                 </div>
 
                 <div class="solution-text">
 
                     <span>INTERACTION 03</span>
 
-                    <h3>Smart Shuffle Preview</h3>
+                    <h3>Like Song + Add to Playlist</h3>
 
                     <p>
-                        An interactive preview that introduces
-                        three suggested songs, giving users
-                        a glimpse of what Smart Shuffle could
-                        add to their listening experience.
+                        This interaction gives users two ways
+                        to save and organize their music.
+                        The heart icon allows users to like a song,
+                        while the plus icon lets them add it to
+                        another playlist. Each action provides
+                        visual feedback to communicate the
+                        selected state.
                     </p>
 
                     <div class="tags">
-                        <span>Music Discovery</span>
-                        <span>Recommendations</span>
-                        <span>JavaScript</span>
+                        <span>Music Organization</span>
+                        <span>Like Interaction</span>
+                        <span>Playlist Management</span>
                     </div>
 
                 </div>
@@ -1193,20 +1927,26 @@
             </div>
 
 
+            <!-- LIVE PROTOTYPE LINK -->
+
             <div class="prototype-link">
 
                 <div>
+
                     <span>EXPLORE THE EXPERIENCE</span>
+
                     <h3>See the interactions in action.</h3>
+
                 </div>
 
-                <a href="#" target="_blank" class="green-button">
+                <a href="https://idm241-io67-sflq.vercel.app/final/build/index.html" target="_blank" class="green-button">
                     View Live Prototype ↗
                 </a>
 
             </div>
 
         </section>
+
 
 
         <!-- RESULTS -->
@@ -1299,14 +2039,13 @@
 
             <div>
                 <h2>Thanks for exploring.</h2>
-                <p>A closer look at the details that make a difference.</p>
             </div>
 
             <a href="#" class="back-top">BACK TO TOP ↑</a>
 
             <div class="footer-bottom">
                 <span>SPOTIFY MICROINTERACTION CASE STUDY</span>
-                <span>DESIGNED & DEVELOPED BY ME</span>
+                <span>DESIGNED & DEVELOPED BY JANET IFEOMA</span>
             </div>
 
         </footer>
