@@ -987,111 +987,85 @@
 
 <hr>
 
-<section class="demo" aria-labelledby="volume-title">
 
-    <h2 id="volume-title">1. Volume Slider with Visual Sound Indicator</h2>
+<section class="demo" aria-labelledby="shuffle-title">
+        <h2 id="shuffle-title">1. Smart Shuffle Preview</h2>
+        <p class="hint">Preview three suggested songs before enabling Shuffle.</p>
 
-    <p class="hint">
-        Adjust the volume and watch the speaker icon respond to changes.
-    </p>
-
-     <div class="volume-demo">
-
-        <div class="speaker level-high" id="speakerIcon"
-             aria-label="Volume high">
-
-            <svg viewBox="0 0 32 32" aria-hidden="true">
-
-                <path d="M3 12h6l8-7v22l-8-7H3z"/>
-
-                <path class="sound-wave wave-one"
-                      d="M21 12a6 6 0 0 1 0 8"/>
-
-                <path class="sound-wave wave-two"
-                      d="M24 8a12 12 0 0 1 0 16"/>
-
-                <path class="sound-wave wave-three"
-                      d="M27 4a17 17 0 0 1 0 24"/>
-
-                <path class="sound-wave mute-x"
-                    d="M21 12l7 8m0-8l-7 8"/>
-                      style="opacity:0"/>
-
-            </svg>
-
-        </div>
-
-        <div class="volume-control">
-
-            <div class="volume-top">
-                <span>Volume</span>
-                <span id="volumeValue">100%</span>
+         <div class="button-row">
+            <div class="button-wrap">
+                <button class="icon-button" id="shuffleButton"
+                        type="button" aria-label="Preview Smart Shuffle"
+                        aria-pressed="false">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="m18 14 4 4-4 4"/>
+                        <path d="M2 18h2.5a5 5 0 0 0 4-2l7-8a5 5 0 0 1 4-2H22"/>
+                        <path d="m18 2 4 4-4 4"/>
+                        <path d="M2 6h2.5a5 5 0 0 1 4 2"/>
+                        <path d="M14 14l1.5 2a5 5 0 0 0 4 2H22"/>
+                    </svg>
+                </button>
+                <span class="tooltip">Preview Smart Shuffle</span>
             </div>
-
-            <input
-                type="range"
-                id="volumeSlider"
-                min="0"
-                max="100"
-                value="100"
-                aria-label="Adjust volume"
-            >
-
-            <p class="volume-status" id="volumeStatus"
-               aria-live="polite">
-                Volume is high
-            </p>
-
         </div>
 
-    </div> 
+        <div class="preview-panel" id="shufflePreview" hidden>
+            <h3>Suggested next songs</h3>
+            <ol>
+                <li>Calm Down — Rema</li>
+                <li>Water — Tyla</li>
+                <li>WHERE SHE GOES — Bad Bunny</li>
+            </ol>
+            <button class="primary-button" id="enableShuffle" type="button">
+                Enable Shuffle
+            </button>
+        </div>
 
-</section>
+        <p class="status" id="shuffleStatus" aria-live="polite">
+            Shuffle is off
+        </p> 
+    </section>
 
-<div class="section-label">TRIGGERS</div>
-<ul>
-    <li>Hover On</li>
-    <li>Hover Off</li>
-    <li>Drag Right</li>
-    <li>Drag Left</li>
-    <li>Drag to Zero</li>
-    <li>Release</li>
-</ul>
+    <div class="section-label">TRIGGERS</div>
+    <ul>
+        <li>Hover On</li>
+        <li>Hover Off</li>
+        <li>Click On</li>
+        <li>Click Enable</li>
+        <li>Click Off</li>
+    </ul>
 
-<div class="section-label">RULES</div>
+    <div class="section-label">RULES</div>
 <ul>
     <li><strong>Hover On:</strong>
         <ul>
             <li>The cursor changes to a hand.</li>
-            <li>The volume slider becomes highlighted.</li>
+            <li>The Shuffle button changes appearance.</li>
         </ul>
     </li>
     <li><strong>Hover Off:</strong>
         <ul>
-            <li>The slider returns to its normal appearance.</li>
+            <li>The cursor changes back to an arrow.</li>
+            <li>The Shuffle button returns to its normal appearance.</li>
         </ul>
     </li>
-    <li><strong>Drag Right:</strong>
+    <li><strong>Click On:</strong>
         <ul>
-            <li>The volume increases.</li>
-            <li>Additional sound waves appear.</li>
+            <li>The preview panel fades in.</li>
+            <li>Three suggested songs appear.</li>
         </ul>
     </li>
-    <li><strong>Drag Left:</strong>
+    <li><strong>Click Enable:</strong>
         <ul>
-            <li>The volume decreases.</li>
-            <li>Sound waves gradually disappear.</li>
+            <li>The preview panel fades out.</li>
+            <li>The Shuffle icon turns green.</li>
+            <li>The message changes to "Shuffle is on."</li>
         </ul>
     </li>
-    <li><strong>Drag to Zero:</strong>
+    <li><strong>Click Off:</strong>
         <ul>
-            <li>All sound waves disappear.</li>
-            <li>An X appears beside the speaker icon.</li>
-        </ul>
-    </li>
-    <li><strong>Release:</strong>
-        <ul>
-            <li>The volume stays at the selected level.</li>
+            <li>The Shuffle icon returns to its normal color.</li>
+            <li>The message changes to "Shuffle is off."</li>
         </ul>
     </li>
 </ul>
@@ -1101,46 +1075,43 @@
     <li><strong>Hover On:</strong>
         <ul>
             <li>The cursor changes to a hand.</li>
-            <li>The volume slider becomes highlighted.</li>
+            <li>The Shuffle button changes appearance.</li>
         </ul>
     </li>
     <li><strong>Hover Off:</strong>
         <ul>
-            <li>The slider returns to its normal appearance.</li>
+            <li>The cursor changes back to an arrow.</li>
+            <li>The Shuffle button returns to its normal appearance.</li>
         </ul>
     </li>
-    <li><strong>Drag Right:</strong>
+    <li><strong>Click On:</strong>
         <ul>
-            <li>The volume increases.</li>
-            <li>Additional sound waves appear.</li>
+            <li>The preview panel fades in.</li>
+            <li>Three suggested songs appear.</li>
         </ul>
     </li>
-    <li><strong>Drag Left:</strong>
+    <li><strong>Click Enable:</strong>
         <ul>
-            <li>The volume decreases.</li>
-            <li>Sound waves gradually disappear.</li>
+            <li>The preview panel fades out.</li>
+            <li>The Shuffle icon turns green.</li>
+            <li>The message changes to "Shuffle is on."</li>
         </ul>
     </li>
-    <li><strong>Drag to Zero:</strong>
+    <li><strong>Click Off:</strong>
         <ul>
-            <li>All sound waves disappear.</li>
-            <li>An X appears beside the speaker icon.</li>
-        </ul>
-    </li>
-    <li><strong>Release:</strong>
-        <ul>
-            <li>The volume stays at the selected level.</li>
+            <li>The Shuffle icon returns to its normal color.</li>
+            <li>The message changes to "Shuffle is off."</li>
         </ul>
     </li>
 </ul>
+    <div class="section-label">LOOPS &amp; MODES</div>
+    <p>No loops or modes.</p>
 
-<div class="section-label">LOOPS &amp; MODES</div>
-<p>No loops or modes.</p>
+    <h2>Visualizations</h2>
+    <video src="/videos/shuffle.mp4"  width="400px" controls></video>
 
-<h2>Visualizations</h2>
-<video src="/videos/volume.mp4"  width="400px" controls></video>
+    <hr>
 
-<hr>
 
 
 <section class="demo" aria-labelledby="like-title">
@@ -1672,6 +1643,162 @@
 
 <h2>Visualizations</h2>
 <video src="/videos/expand.mp4"  width="400px" controls></video>
+
+
+<section class="demo" aria-labelledby="volume-title">
+
+    <h2 id="volume-title">4. Volume Slider with Visual Sound Indicator</h2>
+
+    <p class="hint">
+        Adjust the volume and watch the speaker icon respond to changes.
+    </p>
+
+     <div class="volume-demo">
+
+        <div class="speaker level-high" id="speakerIcon"
+             aria-label="Volume high">
+
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+
+                <path d="M3 12h6l8-7v22l-8-7H3z"/>
+
+                <path class="sound-wave wave-one"
+                      d="M21 12a6 6 0 0 1 0 8"/>
+
+                <path class="sound-wave wave-two"
+                      d="M24 8a12 12 0 0 1 0 16"/>
+
+                <path class="sound-wave wave-three"
+                      d="M27 4a17 17 0 0 1 0 24"/>
+
+                <path class="sound-wave mute-x"
+                    d="M21 12l7 8m0-8l-7 8"/>
+                      style="opacity:0"/>
+
+            </svg>
+
+        </div>
+
+        <div class="volume-control">
+
+            <div class="volume-top">
+                <span>Volume</span>
+                <span id="volumeValue">100%</span>
+            </div>
+
+            <input
+                type="range"
+                id="volumeSlider"
+                min="0"
+                max="100"
+                value="100"
+                aria-label="Adjust volume"
+            >
+
+            <p class="volume-status" id="volumeStatus"
+               aria-live="polite">
+                Volume is high
+            </p>
+
+        </div>
+
+    </div> 
+
+</section>
+
+<div class="section-label">TRIGGERS</div>
+<ul>
+    <li>Hover On</li>
+    <li>Hover Off</li>
+    <li>Drag Right</li>
+    <li>Drag Left</li>
+    <li>Drag to Zero</li>
+    <li>Release</li>
+</ul>
+
+<div class="section-label">RULES</div>
+<ul>
+    <li><strong>Hover On:</strong>
+        <ul>
+            <li>The cursor changes to a hand.</li>
+            <li>The volume slider becomes highlighted.</li>
+        </ul>
+    </li>
+    <li><strong>Hover Off:</strong>
+        <ul>
+            <li>The slider returns to its normal appearance.</li>
+        </ul>
+    </li>
+    <li><strong>Drag Right:</strong>
+        <ul>
+            <li>The volume increases.</li>
+            <li>Additional sound waves appear.</li>
+        </ul>
+    </li>
+    <li><strong>Drag Left:</strong>
+        <ul>
+            <li>The volume decreases.</li>
+            <li>Sound waves gradually disappear.</li>
+        </ul>
+    </li>
+    <li><strong>Drag to Zero:</strong>
+        <ul>
+            <li>All sound waves disappear.</li>
+            <li>An X appears beside the speaker icon.</li>
+        </ul>
+    </li>
+    <li><strong>Release:</strong>
+        <ul>
+            <li>The volume stays at the selected level.</li>
+        </ul>
+    </li>
+</ul>
+
+<div class="section-label">FEEDBACK</div>
+<ul>
+    <li><strong>Hover On:</strong>
+        <ul>
+            <li>The cursor changes to a hand.</li>
+            <li>The volume slider becomes highlighted.</li>
+        </ul>
+    </li>
+    <li><strong>Hover Off:</strong>
+        <ul>
+            <li>The slider returns to its normal appearance.</li>
+        </ul>
+    </li>
+    <li><strong>Drag Right:</strong>
+        <ul>
+            <li>The volume increases.</li>
+            <li>Additional sound waves appear.</li>
+        </ul>
+    </li>
+    <li><strong>Drag Left:</strong>
+        <ul>
+            <li>The volume decreases.</li>
+            <li>Sound waves gradually disappear.</li>
+        </ul>
+    </li>
+    <li><strong>Drag to Zero:</strong>
+        <ul>
+            <li>All sound waves disappear.</li>
+            <li>An X appears beside the speaker icon.</li>
+        </ul>
+    </li>
+    <li><strong>Release:</strong>
+        <ul>
+            <li>The volume stays at the selected level.</li>
+        </ul>
+    </li>
+</ul>
+
+<div class="section-label">LOOPS &amp; MODES</div>
+<p>No loops or modes.</p>
+
+<h2>Visualizations</h2>
+<video src="/videos/volume.mp4"  width="400px" controls></video>
+
+<hr>
 
 </main>
 
